@@ -1,0 +1,20 @@
+git init                                                     
+dir                                                                                                              
+git status                                                   
+cd github-for-devops                                         
+ls                                                           
+dir                                                          
+git init                                                     
+git add testing.py                                           
+git status                                                   
+git rm --cached                                              
+git rm --cached testing.py                                   
+git status                                                   
+git add .                                                    
+git status                                                   
+git commit -m "added testing files"                          
+git status                                                   
+rm testing.py                                                
+git status                                                   
+git restore testing.py                                       
+git status
